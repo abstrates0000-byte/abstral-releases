@@ -3,9 +3,9 @@
   "channel": "crystal",
   "platform": "android",
   "package_name": "io.abstral.mobile.m0.rebirthqa",
-  "version_code": 203,
-  "version": "2.0.3",
+  "version_code": 204,
+  "version": "2.0.4",
   "bytes": 38770743,
-  "sha256": "cd017dbae8e15947d87193e23320cb51e8b073c88c6f9ffc467167491e4a2ba0",
-  "apk_url": "https://github.com/abstrates0000-byte/abstral-releases/releases/download/android-crystal-v2.0.3/Abstral-Crystal-2.0.3.apk"
+  "sha256": "d76904809259a1d3a01f7f58bfceaa4fa3762371d95385695760f161df34a13e",
+  "apk_url": "https://github.com/abstrates0000-byte/abstral-releases/releases/download/android-crystal-v2.0.4/Abstral-Crystal-2.0.4.apk"
 }
